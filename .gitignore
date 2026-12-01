@@ -1,0 +1,60 @@
+# Power BI Desktop projects: local only (published: README, Model.dax, Power Query .pq)
+powerbi/*
+!powerbi/README.md
+!powerbi/Model.dax
+!powerbi/queries/
+powerbi/queries/*
+!powerbi/queries/*.pq
+
+# Tableau workbooks and extracts: local only (published: README, palettes, interactivity report)
+tableau/*
+!tableau/README.md
+!tableau/aldermoor_Preferences.tps
+!tableau/interactivity_report.txt
+!tableau/label_density_report.txt
+
+# Rebuildable synthetic data (regenerate with scripts/run_all.sh); only data/sample is published
+data/raw/
+data/processed/
+tableau/data/
+*.csv.gz
+
+# BI package / model files anywhere
+*.pbip
+*.pbix
+*.pbit
+*.pbir
+*.pbism
+*.tmdl
+*.bim
+model.bim
+report.json
+**/.pbi/
+*.Report/
+*.SemanticModel/
+*.twb
+*.twbx
+*.tds
+*.tdsx
+*.hyper
+*.twbr
+*.twb.lock
+*.twbx.lock
+*.twb.bak
+*.twbx.bak
+~*.twb*
+
+# Python / caches / OS / editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.bak
+*~
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

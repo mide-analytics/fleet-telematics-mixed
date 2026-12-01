@@ -1,0 +1,5 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+lxml>=5.0       # optional: scripts/bi/validate_tableau.py and audit_tableau.py
+jsonschema>=4.0 # optional: scripts/bi/validate_powerbi.py

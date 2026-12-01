@@ -1,0 +1,19 @@
+EX FP Rate by Period @ Executive Overview: 3 rows x 82.5px (need 16.4), longest label 18 ch (fits 18), header 139px of 624px, labels=on
+EX Fleet Mix @ Executive Overview: 3 rows x 82.5px (need 16.4), longest label 3 ch (fits 6), header 60px of 437px, labels=off
+EX Safety by Depot @ Executive Overview: 12 rows x 20.6px (need 16.4), longest label 14 ch (fits 15), header 113px of 624px, labels=on
+TR Triage Funnel @ Alert Triage Control Room: 5 rows x 49.5px (need 16.4), longest label 18 ch (fits 18), header 139px of 533px, labels=on
+TR SLA by Day Raised @ Alert Triage Control Room: 7 cols x 65.6px (need 39.0), longest 5 ch
+TR Top Locations @ Alert Triage Control Room: 12 rows x 20.6px (need 16.4), longest label 25 ch (fits 25), header 185px of 373px, labels=off
+RT FP by Rule @ False Positives & Rule Tuning: 10 rows x 24.8px (need 16.4), longest label 3 ch (fits 6), header 60px of 264px, labels=off
+RT Noise Sources @ False Positives & Rule Tuning: 10 rows x 24.8px (need 16.4), longest label 30 ch (fits 30), header 218px of 400px, labels=off
+RT What-if by Rule @ False Positives & Rule Tuning: 10 rows x 24.8px (need 16.4), longest label 3 ch (fits 6), header 60px of 427px, labels=off
+DS Validated vs Raw @ Driver Safety: 12 rows x 20.6px (need 16.4), longest label 14 ch (fits 15), header 113px of 352px, labels=off
+DS Risk Bands by Depot @ Driver Safety: 12 rows x 20.6px (need 16.4), longest label 14 ch (fits 15), header 113px of 373px, labels=off
+DS Lowest Drivers @ Driver Safety: 12 rows x 20.6px (need 16.4), longest label 12 ch (fits 13), header 100px of 416px, labels=on
+DS Score by Vehicle Class @ Driver Safety: 11 rows x 22.5px (need 16.4), longest label 19 ch (fits 20), header 146px of 533px, labels=on
+DQ Gap by Depot @ Data Quality & Governance: 12 rows x 20.6px (need 16.4), longest label 14 ch (fits 15), header 113px of 533px, labels=on
+DQ Device Worklist @ Data Quality & Governance: 12 rows x 20.6px (need 16.4), longest label 8 ch (fits 8), header 73px of 656px, labels=on
+VH Top Faults @ Vehicle Health & Operations: 12 rows x 20.6px (need 16.4), longest label 30 ch (fits 30), header 218px of 533px, labels=off
+VH Inspection Status @ Vehicle Health & Operations: 9 rows x 27.5px (need 16.4), longest label 28 ch (fits 28), header 205px of 373px, labels=off
+VH Class 1A by Fuel @ Vehicle Health & Operations: 3 rows x 82.5px (need 16.4), longest label 6 ch (fits 6), header 60px of 533px, labels=on
+VH Utilisation by Class @ Vehicle Health & Operations: 11 rows x 22.5px (need 16.4), longest label 19 ch (fits 20), header 146px of 437px, labels=on

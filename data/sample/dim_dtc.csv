@@ -1,0 +1,23 @@
+dtc_code,description,system,severity,applies_to
+P2002,Diesel particulate filter efficiency below threshold,Aftertreatment,Medium,dvan
+P2463,Diesel particulate filter soot accumulation,Aftertreatment,High,dvan
+P20EE,SCR NOx catalyst efficiency below threshold,Aftertreatment,Medium,dvan
+P0420,Catalyst system efficiency below threshold,Aftertreatment,Low,petrol
+P0562,System voltage low,Electrical,Low,all
+B1325,12 V auxiliary battery low (EV),Electrical,Medium,ev
+P0AA6,High-voltage battery isolation fault,HV battery,Critical,ev
+P1E00,On-board charger fault,Charging,Medium,ev
+P0A80,Replace hybrid battery pack,HV battery,High,hybrid
+P0A93,Hybrid inverter cooling system performance,Cooling,Medium,hybrid
+C1A00,Tyre pressure low (TPMS),Tyres,Low,car
+U0100,Lost communication with engine control module,Network,Medium,all
+C0035,Left front wheel speed sensor circuit,Brakes / ABS,High,all
+SPN 3251 FMI 0,DPF differential pressure high,Aftertreatment,High,hgv
+SPN 4364 FMI 18,SCR conversion efficiency low,Aftertreatment,Medium,hgv
+SPN 1761 FMI 1,AdBlue (DEF) tank level very low,Aftertreatment,Medium,hgv
+SPN 100 FMI 1,Engine oil pressure very low,Engine,Critical,diesel
+SPN 110 FMI 0,Engine coolant temperature high,Cooling,Critical,hgv
+SPN 1067 FMI 2,ABS modulator valve fault,Brakes / ABS,High,hgv
+SPN 2659 FMI 4,PTO hydraulic pressure low (jetter / crane),PTO / body,High,pto
+SPN 1638 FMI 0,Hydraulic oil temperature high (PTO),PTO / body,Medium,pto
+SPN 168 FMI 1,Battery potential (voltage) low,Electrical,Low,hgv

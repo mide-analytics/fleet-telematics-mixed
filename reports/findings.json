@@ -1,0 +1,274 @@
+{
+  "pre": {
+    "days": 427,
+    "alerts": 318581,
+    "alerts_per_day": 746.0913348946136,
+    "reviews_per_day": 665.7025761124122,
+    "fp_rate": 0.739526129707481,
+    "genuine_per_day": 173.39812646370024,
+    "sla_met": 0.7951452041300945,
+    "median_h": 3.76,
+    "p90_h": 59.16,
+    "auto_closed_share": 0.10774653855691331,
+    "escalated": 59579
+  },
+  "pilot": {
+    "days": 91,
+    "alerts": 55559,
+    "alerts_per_day": 610.5384615384615,
+    "reviews_per_day": 548.2417582417582,
+    "fp_rate": 0.6787532571657647,
+    "genuine_per_day": 176.12087912087912,
+    "sla_met": 0.8785929043896572,
+    "median_h": 2.38,
+    "p90_h": 36.93099999999998,
+    "auto_closed_share": 0.10203567378822513,
+    "escalated": 12946
+  },
+  "post": {
+    "days": 212,
+    "alerts": 55516,
+    "alerts_per_day": 261.8679245283019,
+    "reviews_per_day": 254.52358490566039,
+    "fp_rate": 0.24096385542168675,
+    "genuine_per_day": 193.16037735849056,
+    "sla_met": 0.943336422613531,
+    "median_h": 0.12,
+    "p90_h": 14.600999999999985,
+    "auto_closed_share": 0.02804596872973557,
+    "escalated": 33056
+  },
+  "alert_volume_change": -0.6490135828138373,
+  "fp_change_pp": -49.85622742857942,
+  "genuine_retained": 1.1139703830590546,
+  "hours_saved_month": 521.5120205138968,
+  "fte_released": 3.2093047416239804,
+  "peak_backlog": 5026,
+  "peak_backlog_date": "2025-01-19",
+  "backlog_end": 9,
+  "backlog_post_avg": 46.489010989010985,
+  "post_sla_weekday": 0.9931904625577685,
+  "post_sla_weekend": 0.46038034865293187,
+  "post_high_sla_weekend": 0.0,
+  "pre_low_p90_days": 18.330625,
+  "top_noise_pre": {
+    "Company car - private use permitted (BIK)": 58301,
+    "Battery-electric instant torque": 18331,
+    "Expired roadworks limit in speed map": 16513,
+    "Streetworks site shuttle (< 15 mph)": 15060,
+    "Early start for planned job": 13745,
+    "EV one-pedal regenerative braking": 12739,
+    "PTO in use (jetter / crane / grab)": 10778,
+    "Welfare van heater / site power": 9468
+  },
+  "top3_noise_share_pre": 0.4430960830391886,
+  "top_noise_post": {
+    "Welfare van heater / site power": 5529,
+    "GPS drift / brief overshoot": 1846,
+    "Seatbelt sensor fault (buckle switch)": 1013,
+    "Junction stop-start": 851,
+    "Battery-electric instant torque": 822,
+    "Expired roadworks limit in speed map": 595
+  },
+  "fp_by_rule": {
+    "COL": {
+      "pre": 0.8350988700564972,
+      "post": 0.3979848866498741
+    },
+    "DHR": {
+      "pre": 0.9035788867285951,
+      "post": 0.14619164619164618
+    },
+    "ENG": {
+      "pre": 0.6208530805687204,
+      "post": 0.48905109489051096
+    },
+    "EVC": {
+      "pre": 0.9003325508607198,
+      "post": 0.34572490706319703
+    },
+    "HAC": {
+      "pre": 0.6685032449972959,
+      "post": 0.1844138394356735
+    },
+    "HBR": {
+      "pre": 0.5349264194508582,
+      "post": 0.15348518916805162
+    },
+    "IDL": {
+      "pre": 0.611287792053598,
+      "post": 0.39194648652228625
+    },
+    "PRV": {
+      "pre": 0.9971435651958419,
+      "post": 0.33540372670807456
+    },
+    "SBT": {
+      "pre": 0.6831269100852502,
+      "post": 0.20332278481012658
+    },
+    "SPD": {
+      "pre": 0.5741033050826878,
+      "post": 0.16551396799566043
+    }
+  },
+  "pilot_fp_pilot_depots": 0.19323892188213795,
+  "pilot_fp_other_depots": 0.7254570223237827,
+  "whatif_80": {
+    "alerts_per_month": 9421.75,
+    "fp_rate": 0.38311177152156806,
+    "genuine_capture": 0.9979895974186717
+  },
+  "whatif_100": {
+    "alerts_per_month": 7404.375,
+    "fp_rate": 0.2287611490954109,
+    "genuine_capture": 0.9805398753693488
+  },
+  "whatif_120": {
+    "alerts_per_month": 5955.666666666667,
+    "fp_rate": 0.16967034197123188,
+    "genuine_capture": 0.8491196439941906
+  },
+  "fleet_safety_score": 82.58584072482861,
+  "fleet_raw_score": 60.468122587559165,
+  "drivers_scored": 2007,
+  "high_risk_validated": 207,
+  "high_risk_raw": 1321,
+  "misflagged": 1114,
+  "score_by_employment": {
+    "Agency": 73.4,
+    "Employed": 83.7
+  },
+  "score_by_tenure": {
+    "2-5 years": 83.8,
+    "5+ years": 84.4,
+    "6-24 months": 83.3,
+    "< 6 months": 78.0
+  },
+  "miles": 59631612.620000005,
+  "co2_t": 27589.544710000002,
+  "idle_cost": 357875.347,
+  "idle_share": 0.11857486534912046,
+  "utilisation": 0.8514111343419374,
+  "fleet_latest": 1803,
+  "idle_cost_winter_share": 0.37495580549168145,
+  "diesel_mpg": 18.761051938545986,
+  "gps_completeness": 0.9839303918466078,
+  "gap_per_100h_by_fw": {
+    "38.6": 225.2,
+    "42.4": 67.5
+  },
+  "completeness_by_fw": {
+    "38.6": 0.9625,
+    "42.4": 0.9888
+  },
+  "completeness_first_month": 0.9830226205774896,
+  "completeness_last_month": 0.9879428288585355,
+  "gap_by_depot_top": {
+    "HER": 147.0,
+    "WRX": 128.5,
+    "SHR": 119.1
+  },
+  "unassigned_share": 0.011742810350320905,
+  "private_mode_alerts": 65553,
+  "dtc_events": 4888,
+  "hc_dtc_per_100vy": 36.16406132889522,
+  "top_dtc": {
+    "P0562": 804,
+    "P2002": 680,
+    "P2463": 430,
+    "B1325": 388,
+    "P20EE": 287
+  },
+  "overdue_items": 130,
+  "inspection_items": 4384,
+  "overdue_by_depot": {
+    "WRX": 20,
+    "HER": 16,
+    "NOT": 13
+  },
+  "due_14": 385,
+  "pmi_overdue": 17,
+  "ccar_private_share_of_fp_pre": 0.27734118564891014,
+  "prv_fp_pre": 0.9971435651958419,
+  "dhr_fp_pre": 0.9035788867285951,
+  "dhr_pto_share_of_fp_pre": 0.6823398151099777,
+  "hac_pre_bev_share_of_fp": 0.926884765131213,
+  "spd_genuine_per_day": {
+    "Pre-change (v1.0)": 41.07259953161593,
+    "Post-change (v2.0)": 58.051886792452834
+  },
+  "spd_genuine_lift": 0.4133969472218815,
+  "spd_classlimit_lift": 0.9752197036849437,
+  "dhr_infringements_per_1k_hgv_days": {
+    "Pre-change (v1.0)": 15.261346280972896,
+    "Post-change (v2.0)": 15.020856296872637
+  },
+  "dhr_alerts_per_1k_hgv_days": {
+    "Pre-change (v1.0)": 177.67671932344024,
+    "Post-change (v2.0)": 18.17631675635955
+  },
+  "prv_genuine": 364,
+  "pool_cars_with_private_use": 26,
+  "pool_cars": 118,
+  "vans_with_private_use": 185,
+  "ccar_private_mile_share": 0.376091542287388,
+  "utilisation_by_group": {
+    "Car": 0.7534,
+    "HGV": 0.8608,
+    "LCV": 0.8899
+  },
+  "pool_utilisation": 0.6208049578963953,
+  "on_call_days": 23663,
+  "ev_share_fleet": 0.21741541874653356,
+  "ev_share_cars": 0.3972602739726027,
+  "ev_share_vans": 0.2092130518234165,
+  "ev_share_miles": 0.18246874454558398,
+  "charge_kwh_total": 4454907.59,
+  "charge_mix": {
+    "Home": 0.4131350028744367,
+    "Depot": 0.3538144143636434,
+    "Public": 0.2330505827619199
+  },
+  "charge_cost": 1258983.47,
+  "public_share_of_charge_cost": 0.5690074540057305,
+  "charge_gbp_per_kwh": 0.28260596759090123,
+  "ev_pence_per_mile": 10.72355514044631,
+  "diesel_van_pence_per_mile": 17.16894411149869,
+  "public_charge_share_winter": 0.2609405658238238,
+  "public_charge_share_summer": 0.20910633029183515,
+  "evc_genuine": 1730,
+  "phev_real_mpg": 45.172351155932674,
+  "company_cars": 324,
+  "bik_value_total": 1238525.0,
+  "class1a_nic_total": 185795.0,
+  "avg_bik_rate_by_fuel": {
+    "BEV": 0.03,
+    "PHEV": 0.1019,
+    "Petrol": 0.3318
+  },
+  "avg_class1a_by_fuel": {
+    "BEV": 190.0,
+    "PHEV": 738.0,
+    "Petrol": 1519.0
+  },
+  "avg_bik_tax_40_by_fuel": {
+    "BEV": 508.0,
+    "PHEV": 1966.0,
+    "Petrol": 4050.0
+  },
+  "genuine_per_1k_mi_by_group": {
+    "Car": 2.648245609541629,
+    "HGV": 1.4958597156625417,
+    "LCV": 2.3411849912806098
+  },
+  "welfare_heater_share_of_fp_post": 0.42530769230769233,
+  "idl_fp_post": 0.39194648652228625,
+  "crew_vans": 377,
+  "completeness_rural": 0.9782728239207371,
+  "completeness_post_fw": 0.9879219374102959,
+  "completeness_pre_fw": 0.98271714419915,
+  "aftertreatment_share": 0.4165302782324059,
+  "ev_dtc_share": 0.13236497545008183,
+  "pto_fault_share_hgv": 0.21444201312910285
+}

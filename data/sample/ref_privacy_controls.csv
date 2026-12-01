@@ -1,0 +1,12 @@
+control_order,control,description,status,evidence
+1,Pseudonymisation,Driver identity replaced by a salted SHA-256 key (DRV-xxxxxxxx); HR holds the lookup,In place,100% of driver records keyed by hash; 0 names in the model
+2,Data minimisation,"Only fields needed for safety, compliance and asset use are loaded (no live tracking feed)",In place,Trip summaries are daily; GPS kept at event level only
+3,Private mode,GPS withheld for company-car private journeys (BIK) and authorised personal use outside working hours,In place,Company-car private-mode alerts shown as 'location suppressed'
+4,Role-based access,Row-level security: depot managers see their depot; analysts see all; HR sees driver lookup only,In place,"RLS roles: Analyst, DepotManager, HRLookup (documented)"
+5,Retention,"Event-level GPS 13 months, alert & triage records 24 months, aggregates 6 years",In place,Purge job scheduled monthly
+6,Lawful basis & DPIA,Legitimate interest (fleet safety & duty of care); DPIA reviewed for rule-set PAR-25,Review due,DPIA re-review scheduled before the next rule change
+7,Transparency,"Driver handbook & telematics policy explain monitoring, scoring and triage",In place,Policy v3.2 issued to all drivers
+8,Human review,No sanction from an automated alert: every genuine breach is analyst-reviewed before line-manager action,In place,100% of escalations have an analyst decision
+9,Audit trail,Every triage decision time-stamped with a pseudonymised analyst ID,In place,Case log retained 24 months
+10,Data quality controls,"Automated checks on completeness, duplicates, latency, coordinates and driver ID",In place,See Data quality page / docs/05
+11,Third-party feeds,"PAR-25 joins the fleet policy register, HR on-call rota (yes/no per driver-day only) and tachograph driver-card activity; no HR detail beyond the rota flag is loaded",In place,Data-sharing agreement DSA-07 with HR; tachograph data via the Geotab add-in

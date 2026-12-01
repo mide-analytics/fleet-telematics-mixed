@@ -1,0 +1,73 @@
+## Executive Overview
+  quick filter Month  on 'Alerts (monthly)': EX BAN Alerts per Day, EX BAN FP Rate, EX Alert Outcomes, EX FP Rate by Period
+      not affected: EX BAN Fleet, EX BAN Utilisation, EX BAN EV Share, EX BAN Safety, EX Fleet Mix, EX Safety by Depot
+  quick filter Depot  on 'Alerts (monthly)': EX BAN Alerts per Day, EX BAN FP Rate, EX Alert Outcomes, EX FP Rate by Period
+      not affected: EX BAN Fleet, EX BAN Utilisation, EX BAN EV Share, EX BAN Safety, EX Fleet Mix, EX Safety by Depot
+  quick filter Vehicle Class on 'Alerts (monthly)': EX BAN Alerts per Day, EX BAN FP Rate, EX Alert Outcomes, EX FP Rate by Period
+      not affected: EX BAN Fleet, EX BAN Utilisation, EX BAN EV Share, EX BAN Safety, EX Fleet Mix, EX Safety by Depot
+  quick filter Rule   on 'Alerts (monthly)': EX BAN Alerts per Day, EX BAN FP Rate, EX Alert Outcomes, EX FP Rate by Period
+      not affected: EX BAN Fleet, EX BAN Utilisation, EX BAN EV Share, EX BAN Safety, EX Fleet Mix, EX Safety by Depot
+  action EX Safety by Depot -> Depot: EX BAN Fleet, EX BAN Utilisation
+  action EX Safety by Depot -> Depot: EX BAN EV Share, EX Fleet Mix
+  action EX Safety by Depot -> Depot: EX BAN Safety
+  action EX Safety by Depot -> Depot: EX BAN Alerts per Day, EX BAN FP Rate, EX Alert Outcomes, EX FP Rate by Period
+## Alert Triage Control Room
+  quick filter Month  on 'Alerts (monthly)': TR BAN Alerts, TR BAN SLA, TR BAN Hours, TR BAN Genuine per Day, TR BAN Escalated, TR Queue by Rule
+      not affected: TR BAN Backlog, TR Alert Map, TR Triage Funnel, TR Backlog Trend, TR SLA by Day Raised, TR Top Locations
+  quick filter Depot  on 'Alerts (monthly)': TR BAN Alerts, TR BAN SLA, TR BAN Hours, TR BAN Genuine per Day, TR BAN Escalated, TR Queue by Rule
+      not affected: TR BAN Backlog, TR Alert Map, TR Triage Funnel, TR Backlog Trend, TR SLA by Day Raised, TR Top Locations
+  quick filter Vehicle Class on 'Alerts (monthly)': TR BAN Alerts, TR BAN SLA, TR BAN Hours, TR BAN Genuine per Day, TR BAN Escalated, TR Queue by Rule
+      not affected: TR BAN Backlog, TR Alert Map, TR Triage Funnel, TR Backlog Trend, TR SLA by Day Raised, TR Top Locations
+  quick filter Rule   on 'Alerts (monthly)': TR BAN Alerts, TR BAN SLA, TR BAN Hours, TR BAN Genuine per Day, TR BAN Escalated, TR Queue by Rule
+      not affected: TR BAN Backlog, TR Alert Map, TR Triage Funnel, TR Backlog Trend, TR SLA by Day Raised, TR Top Locations
+  action TR Queue by Rule -> Rule: TR BAN Alerts, TR BAN SLA, TR BAN Hours, TR BAN Genuine per Day, TR BAN Escalated
+  action TR Queue by Rule -> Rule: TR BAN Backlog, TR Backlog Trend
+  action TR Queue by Rule -> Rule: TR Alert Map
+  action TR Queue by Rule -> Rule: TR Triage Funnel
+  action TR Queue by Rule -> Rule: TR SLA by Day Raised
+## False Positives & Rule Tuning
+  quick filter Month  on 'Alerts (monthly)': RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT FP Heatmap, RT Noise Sources, RT Pilot Trend
+      not affected: RT Replay Curve, RT What-if by Rule, RT What-if Summary
+  quick filter Depot  on 'Alerts (monthly)': RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT FP Heatmap, RT Noise Sources, RT Pilot Trend
+      not affected: RT Replay Curve, RT What-if by Rule, RT What-if Summary
+  quick filter Vehicle Class on 'Alerts (monthly)': RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT FP Heatmap, RT Noise Sources, RT Pilot Trend
+      not affected: RT Replay Curve, RT What-if by Rule, RT What-if Summary
+  quick filter Rule   on 'Alerts (monthly)': RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT FP Heatmap, RT Noise Sources, RT Pilot Trend
+      not affected: RT Replay Curve, RT What-if by Rule, RT What-if Summary
+  action RT FP Heatmap -> Depot: RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT Noise Sources, RT Pilot Trend
+  action RT FP Heatmap -> Rule: RT BAN FP Pre, RT BAN FP Post, RT BAN Retained, RT BAN Hours Saved, RT FP by Rule, RT Noise Sources, RT Pilot Trend
+## Driver Safety
+  quick filter Month  on 'Driver safety (monthly)': DS BAN Score, DS BAN Genuine, DS BAN Speeding, DS Score by Vehicle Class
+      not affected: DS BAN Drivers Hours, DS BAN High Risk, DS BAN High Risk Raw, DS Events by Type, DS Depot x Event Heatmap, DS Validated vs Raw, DS Risk Bands by Depot, DS Lowest Drivers
+  quick filter Depot  on 'Driver safety (monthly)': DS BAN Score, DS BAN Genuine, DS BAN Speeding, DS Score by Vehicle Class
+      not affected: DS BAN Drivers Hours, DS BAN High Risk, DS BAN High Risk Raw, DS Events by Type, DS Depot x Event Heatmap, DS Validated vs Raw, DS Risk Bands by Depot, DS Lowest Drivers
+  quick filter Vehicle Class on 'Driver safety (monthly)': DS BAN Score, DS BAN Genuine, DS BAN Speeding, DS Score by Vehicle Class
+      not affected: DS BAN Drivers Hours, DS BAN High Risk, DS BAN High Risk Raw, DS Events by Type, DS Depot x Event Heatmap, DS Validated vs Raw, DS Risk Bands by Depot, DS Lowest Drivers
+  action DS Depot x Event Heatmap -> Depot: DS BAN Score, DS BAN Genuine, DS BAN Speeding, DS Score by Vehicle Class
+  action DS Depot x Event Heatmap -> Depot: DS BAN Drivers Hours
+  action DS Depot x Event Heatmap -> Depot: DS BAN High Risk, DS BAN High Risk Raw, DS Risk Bands by Depot
+  action DS Depot x Event Heatmap -> Depot: DS Events by Type
+  action DS Depot x Event Heatmap -> Depot: DS Validated vs Raw
+## Data Quality & Governance
+  quick filter Month  on 'Trips & operations (monthly)': DQ BAN Score, DQ BAN Completeness, DQ BAN Gap Hours, DQ BAN Duplicates, DQ BAN Unassigned, DQ Completeness by Firmware, DQ Gap by Depot
+      not affected: DQ BAN Issues, DQ Issues by Type, DQ Device Worklist, DQ Privacy Register
+  quick filter Depot  on 'Trips & operations (monthly)': DQ BAN Score, DQ BAN Completeness, DQ BAN Gap Hours, DQ BAN Duplicates, DQ BAN Unassigned, DQ Completeness by Firmware, DQ Gap by Depot
+      not affected: DQ BAN Issues, DQ Issues by Type, DQ Device Worklist, DQ Privacy Register
+  quick filter Vehicle Class on 'Trips & operations (monthly)': DQ BAN Score, DQ BAN Completeness, DQ BAN Gap Hours, DQ BAN Duplicates, DQ BAN Unassigned, DQ Completeness by Firmware, DQ Gap by Depot
+      not affected: DQ BAN Issues, DQ Issues by Type, DQ Device Worklist, DQ Privacy Register
+  action DQ Gap by Depot -> Depot: DQ BAN Score, DQ BAN Completeness, DQ BAN Gap Hours, DQ BAN Duplicates, DQ BAN Unassigned, DQ Completeness by Firmware
+  action DQ Gap by Depot -> Depot: DQ BAN Issues, DQ Issues by Type
+## Vehicle Health & Operations
+  quick filter Month  on 'Fleet mix, EV & private use (monthly)': VH BAN EV ppm, VH BAN PHEV MPG, VH BAN Private Share, VH Utilisation by Class
+      not affected: VH BAN DTC, VH BAN Overdue, VH BAN Class 1A, VH DTC Heatmap, VH Top Faults, VH Inspection Status, VH Charging Mix, VH Class 1A by Fuel
+  quick filter Depot  on 'Fleet mix, EV & private use (monthly)': VH BAN EV ppm, VH BAN PHEV MPG, VH BAN Private Share, VH Utilisation by Class
+      not affected: VH BAN DTC, VH BAN Overdue, VH BAN Class 1A, VH DTC Heatmap, VH Top Faults, VH Inspection Status, VH Charging Mix, VH Class 1A by Fuel
+  quick filter Vehicle Class on 'Fleet mix, EV & private use (monthly)': VH BAN EV ppm, VH BAN PHEV MPG, VH BAN Private Share, VH Utilisation by Class
+      not affected: VH BAN DTC, VH BAN Overdue, VH BAN Class 1A, VH DTC Heatmap, VH Top Faults, VH Inspection Status, VH Charging Mix, VH Class 1A by Fuel
+  action VH Utilisation by Class -> Vehicle Class: VH BAN DTC
+  action VH Utilisation by Class -> Vehicle Class: VH BAN Overdue, VH Inspection Status
+  action VH Utilisation by Class -> Vehicle Class: VH BAN EV ppm, VH BAN PHEV MPG, VH BAN Private Share
+  action VH Utilisation by Class -> Vehicle Class: VH BAN Class 1A, VH Class 1A by Fuel
+  action VH Utilisation by Class -> Vehicle Class: VH DTC Heatmap, VH Top Faults
+  action VH Utilisation by Class -> Vehicle Class: VH Charging Mix
+  action VH DTC Heatmap -> System: VH Top Faults

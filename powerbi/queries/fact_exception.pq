@@ -1,0 +1,8 @@
+// fact_exception - Power Query M (DataFolder = folder holding the processed CSVs)
+let
+    Source = Csv.Document(File.Contents(DataFolder & "fact_exception.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    BlanksToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+    Typed = Table.TransformColumnTypes(BlanksToNull, {{"alert_id", type text}, {"rule_id", type text}, {"rule_version", type text}, {"raised_ts", type datetime}, {"vehicle_id", type text}, {"driver_key", type text}, {"location_id", type text}, {"latitude", type number}, {"longitude", type number}, {"location_suppressed", type logical}, {"metric_value", type number}, {"metric_unit", type text}, {"duration_s", type number}, {"severity", type text}, {"ambient_c", type number}, {"dtc_code", type text}, {"triage_status", type text}, {"reviewed_ts", type datetime}, {"escalated_ts", type datetime}, {"lm_closed_ts", type datetime}, {"lm_outcome", type text}, {"analyst_id", type text}, {"sla_hours", Int64.Type}, {"date", type date}, {"hour_of_day", Int64.Type}, {"depot_id", type text}, {"is_auto_closed", Int64.Type}, {"is_reviewed", Int64.Type}, {"is_open", Int64.Type}, {"is_false_positive", Int64.Type}, {"is_genuine", Int64.Type}, {"is_escalated", Int64.Type}, {"triage_hours", type number}, {"sla_met", type number}, {"lm_days", type number}, {"noise_source", type text}, {"safety_weight", type number}, {"genuine_weight", type number}, {"raw_weight", type number}, {"review_minutes", type number}, {"outcome_group", type text}}, "en-US")
+in
+    Typed

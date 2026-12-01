@@ -1,0 +1,31 @@
+rule_version_id,rule_id,version,scope,effective_from,effective_to,threshold,unit,condition,change_ticket
+aSPD1,SPD,v1.0,Fleet,2024-04-01,2025-08-31,5.0,mph over limit,"Speed >= posted limit + 5 mph for 10 s, every vehicle on the posted limit",BASELINE
+aSPD2,SPD,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,6.0,mph over limit,Speed >= applicable limit + 10% + 2 mph for 20 s; applicable limit = posted limit capped by the vehicle-class limit (vans > 2t and HGVs: 50 mph single / 60 mph dual carriageway); 11 stale speed-map segments corrected,CHG-3107
+aSPD3,SPD,v2.0,Fleet,2025-09-01,,6.0,mph over limit,Speed >= applicable limit + 10% + 2 mph for 20 s; applicable limit = posted limit capped by the vehicle-class limit (vans > 2t and HGVs: 50 mph single / 60 mph dual carriageway); 11 stale speed-map segments corrected,CHG-3152
+aHBR1,HBR,v1.0,Fleet,2024-04-01,2025-08-31,0.32,g (decel),"Deceleration >= 0.32 g, all vehicles",BASELINE
+aHBR2,HBR,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,0.42,g (decel),"Cars >= 0.42 g, vans >= 0.38 g, HGVs >= 0.30 g; EV one-pedal regenerative braking filtered",CHG-3107
+aHBR3,HBR,v2.0,Fleet,2025-09-01,,0.42,g (decel),"Cars >= 0.42 g, vans >= 0.38 g, HGVs >= 0.30 g; EV one-pedal regenerative braking filtered",CHG-3152
+aHAC1,HAC,v1.0,Fleet,2024-04-01,2025-08-31,0.28,g (accel),"Acceleration >= 0.28 g, all powertrains",BASELINE
+aHAC2,HAC,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,0.33,g (accel),Petrol / diesel >= 0.33 g; battery-electric cars and vans >= 0.42 g (instant torque),CHG-3107
+aHAC3,HAC,v2.0,Fleet,2025-09-01,,0.33,g (accel),Petrol / diesel >= 0.33 g; battery-electric cars and vans >= 0.42 g (instant torque),CHG-3152
+aSBT1,SBT,v1.0,Fleet,2024-04-01,2025-08-31,5.0,seconds,Unbuckled for 5 s at any speed,BASELINE
+aSBT2,SBT,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,30.0,seconds,Unbuckled for 30 s above 15 mph (streetworks site shuttles exempt),CHG-3107
+aSBT3,SBT,v2.0,Fleet,2025-09-01,,30.0,seconds,Unbuckled for 30 s above 15 mph (streetworks site shuttles exempt),CHG-3152
+aCOL1,COL,v1.0,Fleet,2024-04-01,2025-08-31,1.8,g (impact),Impact >= 1.8 g,BASELINE
+aCOL2,COL,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,2.5,g (impact),Impact >= 2.5 g with speed drop >= 10 mph within 2 s (pothole / tipper-body / grab filter),CHG-3107
+aCOL3,COL,v2.0,Fleet,2025-09-01,,2.5,g (impact),Impact >= 2.5 g with speed drop >= 10 mph within 2 s (pothole / tipper-body / grab filter),CHG-3152
+aDHR1,DHR,v1.0,Fleet,2024-04-01,2025-08-31,270.0,minutes driving without a 45-min break,Ignition-on time >= 4h30 without a 45-min ignition-off break (HGV),BASELINE
+aDHR2,DHR,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,270.0,minutes driving without a 45-min break,Tachograph driver-card DRIVING mode >= 4h30 without a qualifying break (EU 561/2006 / AETR); PTO and other-work time excluded,CHG-3107
+aDHR3,DHR,v2.0,Fleet,2025-09-01,,270.0,minutes driving without a 45-min break,Tachograph driver-card DRIVING mode >= 4h30 without a qualifying break (EU 561/2006 / AETR); PTO and other-work time excluded,CHG-3152
+aPRV1,PRV,v1.0,Fleet,2024-04-01,2025-08-31,0.5,miles outside working time,"Any movement outside 07:00-18:00 Mon-Fri, every vehicle",BASELINE
+aPRV2,PRV,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,10.0,miles outside working time,"Pool cars and commercial vehicles only, >= 10 miles outside working time; company cars (private use taxed as BIK) and engineers on the HR on-call rota excluded",CHG-3107
+aPRV3,PRV,v2.0,Fleet,2025-09-01,,10.0,miles outside working time,"Pool cars and commercial vehicles only, >= 10 miles outside working time; company cars (private use taxed as BIK) and engineers on the HR on-call rota excluded",CHG-3152
+aIDL1,IDL,v1.0,Fleet,2024-04-01,2025-08-31,3.0,minutes,Idling >= 3 min,BASELINE
+aIDL2,IDL,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,5.0,minutes,Idling >= 5 min; exempt when PTO active (jetter / crane / grab) or first 10 min below 3 C,CHG-3107
+aIDL3,IDL,v2.0,Fleet,2025-09-01,,5.0,minutes,Idling >= 5 min; exempt when PTO active (jetter / crane / grab) or first 10 min below 3 C,CHG-3152
+aEVC1,EVC,v1.0,Fleet,2024-04-01,2025-08-31,72.0,planned miles as % of remaining range,State of charge assumes a 60-mile day: fires when 60 mi >= 72% of remaining range (OBD state of charge),BASELINE
+aEVC2,EVC,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,90.0,planned miles as % of remaining range,Planned route from the work-management system >= 90% of remaining range (OEM API state of charge),CHG-3107
+aEVC3,EVC,v2.0,Fleet,2025-09-01,,90.0,planned miles as % of remaining range,Planned route from the work-management system >= 90% of remaining range (OEM API state of charge),CHG-3152
+aENG1,ENG,v1.0,Fleet,2024-04-01,2025-08-31,1.0,occurrences in 24h,Any MIL-on fault,BASELINE
+aENG2,ENG,v2.0,"Pilot (WAR, NOT)",2025-06-02,2025-08-31,2.0,occurrences in 24h,"MIL-on fault seen >= 2 times in 24 h, or any high / critical severity fault",CHG-3107
+aENG3,ENG,v2.0,Fleet,2025-09-01,,2.0,occurrences in 24h,"MIL-on fault seen >= 2 times in 24 h, or any high / critical severity fault",CHG-3152

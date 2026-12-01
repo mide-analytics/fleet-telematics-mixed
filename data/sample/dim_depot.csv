@@ -1,0 +1,13 @@
+depot_id,depot_name,region,nation,latitude,longitude,operating_pattern,is_pilot_depot,pilot_label
+WAR,Warwick (HQ),West Midlands,England,52.282,-1.585,Day,True,"Pilot depots (WAR, NOT)"
+BHM,Birmingham (Tyseley),West Midlands,England,52.466,-1.833,24/7,False,Other depots
+WOL,Wolverhampton (Bilston),West Midlands,England,52.566,-2.075,Day,False,Other depots
+STK,Stoke-on-Trent (Etruria),West Midlands,England,53.018,-2.196,24/7,False,Other depots
+NOT,Nottingham (Colwick),East Midlands,England,52.96,-1.096,24/7,True,"Pilot depots (WAR, NOT)"
+DER,Derby (Pride Park),East Midlands,England,52.915,-1.448,Day,False,Other depots
+LEI,Leicester (Beaumont Leys),East Midlands,England,52.66,-1.15,Day,False,Other depots
+WOR,Worcester (Blackpole),West Midlands,England,52.215,-2.201,Day,False,Other depots
+HER,Hereford (Rotherwas),West Midlands,England,52.033,-2.699,Day,False,Other depots
+SHR,Shrewsbury (Battlefield),West Midlands,England,52.735,-2.733,Day,False,Other depots
+WRX,Wrexham (Industrial Estate),Wales,Wales,53.056,-2.944,Day,False,Other depots
+TEL,Telford (Hortonwood),West Midlands,England,52.715,-2.46,Day,False,Other depots

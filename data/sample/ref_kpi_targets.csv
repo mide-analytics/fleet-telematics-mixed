@@ -1,0 +1,9 @@
+kpi_order,kpi,target
+1,Utilisation (weekday),>= 85%
+2,False-positive rate (reviewed alerts),<= 30%
+3,Triage SLA met,>= 90%
+4,Fleet safety score,>= 85
+5,GPS data completeness,>= 98.5%
+6,Maintenance overdue items,0 (red > 1%)
+7,Idle time share of engine-on time,<= 12%
+8,Genuine breaches escalated within SLA,>= 95%
